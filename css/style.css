@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #506dec, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.app-container {
+  background: rgba(42, 40, 40, 0.723);
+  padding: 40px 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+  backdrop-filter: blur(15px);
+  width: 90%;
+  max-width: 400px;
+  animation: slideUp 0.6s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+h1 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+button {
+  padding: 12px;
+  background: #fff;
+  color: #764ba2;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #764ba2;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.result {
+  margin-top: 25px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  transition: all 0.5s ease;
+}
+
+.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.grade {
+  font-size: 2.5rem;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.Aplus { color: #00ffae; text-shadow: 0 0 15px #00ffae; }
+.A { color: #d0ff00; text-shadow: 0 0 15px #d0ff00; }
+.B { color: #fff700; text-shadow: 0 0 15px #fff700; }
+.C { color: #ffa600; text-shadow: 0 0 15px #ffa600; }
+.D { color: #ff5900; text-shadow: 0 0 15px #ff5900; }
+.F { color: #ff0055; text-shadow: 0 0 15px #ff0055; }
+
+@media (max-width: 500px) {
+  .app-container {
+    padding: 30px 25px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  input, button {
+    font-size: 15px;
+  }
+}
